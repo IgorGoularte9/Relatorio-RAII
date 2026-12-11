@@ -9,7 +9,6 @@ Este repositório compara o gerenciamento de arquivos em C++ e Java por meio de 
 ## Organização
 
 - `relatorio-raii-cpp-java.pdf`: estudo conceitual, implementação, testes, comparação, conclusão, referências e código integral nos anexos.
-- `relatorio-raii-cpp-java.docx`: versão editável do relatório, com a mesma estrutura e os códigos em anexos.
 - `cpp/relatorio_arquivos.cpp`: implementação C++17 usando `std::ifstream` com duração limitada ao escopo da função.
 - `java/RelatorioArquivos.java`: implementação Java usando `AutoCloseable` e try-with-resources.
 - `testes/`: arquivos comuns às duas implementações e script de reprodução no Windows.
