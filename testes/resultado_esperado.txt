@@ -1,0 +1,6 @@
+Arquivo: caso_basico.txt | linhas=3 | palavras=12 | caracteres=65
+Arquivo: vazio.txt | linhas=0 | palavras=0 | caracteres=0
+Arquivo: depois_do_erro.txt | linhas=2 | palavras=5 | caracteres=31
+Arquivo: limite_crlf.txt | linhas=2 | palavras=5 | caracteres=23
+Totais dos arquivos processados com sucesso | linhas=7 | palavras=22 | caracteres=119
+Erros recuperáveis esperados: marcador #ERRO# na linha 2; UTF-8 inválido na linha 1; arquivo ausente.

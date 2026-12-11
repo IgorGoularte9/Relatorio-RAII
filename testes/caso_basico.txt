@@ -1,0 +1,3 @@
+RAII liga arquivo ao escopo.
+Uma linha mede palavras, café e ação.
+

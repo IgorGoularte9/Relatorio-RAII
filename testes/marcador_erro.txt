@@ -1,0 +1,3 @@
+Tudo começa bem.
+Aqui aparece #ERRO# no meio.
+Esta linha não deve ser processada.
